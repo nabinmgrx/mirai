@@ -33,13 +33,13 @@ module.exports = {
 
       // Get bot information
       const botID = global.client.botID;
-      const botName = global.config.botNickname || 'FB Bot';
+      const botName = global.config.botNickname || 'Suzume Bot';
       const prefix = global.config.prefix;
       const ownerID = global.config.ownerID;
 
       // Get owner data
       let ownerData = await global.User.findOne({ userID: ownerID });
-      const ownerName = ownerData?.name || 'Bot Owner';
+      const ownerName = ownerData?.name || 'https://www.facebook.com/nabin.mgrx.237081';
 
       // Count commands
       const totalCommands = global.client.commands.size;
