@@ -67,7 +67,7 @@ module.exports = {
 \r
 💡 Try typing "${prefix}help" to see available commands!\r
 \r
-👑 Bot Owner:`;
+👑 Bot Owner: https://www.facebook.com/nabin.mgrx.237081`;
 
       // Share contact with text in single message
       // shareContact(text, contactID, threadID, callback)
