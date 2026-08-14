@@ -1,5 +1,5 @@
 {
-  "mongoURI": "mongodb+srv://nabinmgrx42_db_user:<db_password>@cluster0.xucxppc.mongodb.net/?appName=Cluster0",
+  "mongoURI": "mongodb+srv://nabinmgrx42_db_user:<db_@mine123456#>@cluster0.xucxppc.mongodb.net/?appName=Cluster0",
   "appstateSyncMinutes": 10,
   "ownerID": "100087555698178",
   "adminIDs": [
