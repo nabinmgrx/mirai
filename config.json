@@ -1,5 +1,5 @@
 {
-  "mongoURI": "mongodb+srv://username:pass@cluster0.8ib7j.mongodb.net/facebook_bot?retryWrites=true&w=majority&appName=Cluster0",
+  "mongoURI": "mongodb+srv://devisingjali931_db_user:0G8qCqNNO1B3xaCN@cluster0.ldyvjob.mongodb.net/?appName=Cluster0",
   "appstateSyncMinutes": 10,
   "ownerID": "100087555698178",
   "adminIDs": [
